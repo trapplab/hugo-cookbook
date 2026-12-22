@@ -1,6 +1,14 @@
+# ARCHIVED
+
+I've switched over to https://github.com/deranjer/cookira and will not be updating this any longer.
+
 # Cookbook Theme
 
 [Demo Site](https://wonderful-raman-ea1990.netlify.app)
+
+## Updates
+
+This theme was updated, and the new minimum hugo version is `0.146.3`.
 
 ## About
 
